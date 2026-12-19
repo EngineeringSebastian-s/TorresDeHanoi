@@ -1,4 +1,4 @@
-.hanoi{
+.hanoi {
     position: relative;
     display: flex;
     justify-content: center;
@@ -7,7 +7,7 @@
     height: 40vmin;
 }
 
-.hanoi .title{
+.hanoi .title {
     height: 100px;
     vertical-align: middle;
     text-align: center;
@@ -16,12 +16,12 @@
     font-weight: bold;
 }
 
-.tower{
+.tower {
     position: relative;
     width: 40vmin;
 }
 
-.tower .rod{
+.tower .rod {
     position: absolute;
     border-radius: 1vmin;
     left: 17vmin;
@@ -33,14 +33,13 @@
     font-weight: bold;
 }
 
-
-.tower .discs{
+.tower .discs {
     position: absolute;
     bottom: 9.5vmin;
     left: 4.5vmin;
 }
 
-.tower .disc{
+.tower .disc {
     display: flex;
     z-index: 1;
     border-radius: 1vmin;
@@ -49,7 +48,6 @@
     justify-content: center;
     align-items: center;
 }
-
 
 .tower .disc.one {
     margin: 0 10vmin;
@@ -69,7 +67,7 @@
 .tower .disc.four {
     margin: 0 4vmin;
     width: 22vmin;
-    background: linear-gradient(to right, #B96CE6, #864EA6, #A460CC);
+    background: linear-gradient(to right, #b96ce6, #864ea6, #a460cc);
 }
 .tower .disc.five {
     margin: 0 2vmin;
@@ -81,7 +79,6 @@
     background: linear-gradient(to right, #f2a097, #ff3a24, #e74c3c);
 }
 
-
 .hanoi .base {
     position: absolute;
     display: block;
@@ -90,6 +87,22 @@
     border-radius: 1vmin;
     width: 170vmin;
     height: 7.5vmin;
-    background: linear-gradient(to right, rgba(255, 255, 255, 0.3), transparent),
-    linear-gradient(#b27315, #966f33 13%, #faddb0 14.5%, #faddb0 27.5%, #966f33 29%, #966f33 42%, #faddb0 43.5%, #d7b889 56.5%, #966f33 58%, #966f33 71%, #d7b889 72.5%, #d7b889 85.5%, #966f33 87%, #b27315);
+    background:
+        linear-gradient(to right, rgba(255, 255, 255, 0.3), transparent),
+        linear-gradient(
+            #b27315,
+            #966f33 13%,
+            #faddb0 14.5%,
+            #faddb0 27.5%,
+            #966f33 29%,
+            #966f33 42%,
+            #faddb0 43.5%,
+            #d7b889 56.5%,
+            #966f33 58%,
+            #966f33 71%,
+            #d7b889 72.5%,
+            #d7b889 85.5%,
+            #966f33 87%,
+            #b27315
+        );
 }
